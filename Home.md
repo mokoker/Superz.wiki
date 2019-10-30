@@ -15,3 +15,14 @@ resolution increased with two layer network
 original high res image
 
 ![original](https://github.com/mokoker/Superz/blob/master/figures/onelayeroriginal.png)
+
+car low res image
+
+![carlow](https://github.com/mokoker/Superz/blob/master/figures/carlow.png)
+
+car regenerated
+https://github.com/mokoker/Superz/blob/master/figures/carregenx4.png
+
+car original
+
+https://github.com/mokoker/Superz/blob/master/figures/carhigh.png
