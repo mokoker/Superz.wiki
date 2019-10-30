@@ -33,7 +33,7 @@ car original
 
 ***
 
-16x super resolution from 40*40 to 160*160
+16x super resolution from 40x40 to 160x160
 
 low res
 
