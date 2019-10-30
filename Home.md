@@ -29,3 +29,24 @@ car regenerated
 car original
 
 ![original](https://github.com/mokoker/Superz/blob/master/figures/carhigh.png)
+
+
+***
+
+16x super resolution from 40*40 to 160*160
+
+low res
+
+![16low](https://github.com/mokoker/Superz/blob/master/figures/16x2low.png)
+
+regenerated 
+
+![regen1](https://github.com/mokoker/Superz/blob/master/figures/x164layer.png)
+
+regenerated 2
+
+![regen 2](https://github.com/mokoker/Superz/blob/master/figures/16x2regen2.png)
+
+original 
+
+![original](https://github.com/mokoker/Superz/blob/master/figures/16x2original.png)
