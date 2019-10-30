@@ -1,4 +1,4 @@
-A repo for super resolution using neural networks.
+A repo for super resolution using basic neural networks.
 
 low resolution image
 
