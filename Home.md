@@ -1,5 +1,7 @@
 A repo for super resolution using basic neural networks.
 
+
+
 low resolution image
 
 ![low](https://github.com/mokoker/Superz/blob/master/figures/onelayerlow.png)
