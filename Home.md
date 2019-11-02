@@ -56,17 +56,17 @@ supermoviechunks notebook scales a full hd movie to a 4k movie. Here are 3 scree
 full hd image
 ![bladerunner low](https://github.com/mokoker/Superz/blob/master/figures/330lo.jpg)
 
-4k image
+4k upscaled image
 ![bladerunner high](https://github.com/mokoker/Superz/blob/master/figures/330x.jpg)
 
 full hd image
 ![bladerunner low](https://github.com/mokoker/Superz/blob/master/figures/379lo.jpg)
 
-4k image
+4k upscaled image
 ![bladerunner high](https://github.com/mokoker/Superz/blob/master/figures/379x.jpg)
 
 full hd image
 ![bladerunner low](https://github.com/mokoker/Superz/blob/master/figures/409lo.jpg)
 
-4k image
+4k upscaled image
 ![bladerunner high](https://github.com/mokoker/Superz/blob/master/figures/409x.jpg)
