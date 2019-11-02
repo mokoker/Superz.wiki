@@ -58,3 +58,9 @@ full hd image
 
 4k image
 ![bladerunner high](https://github.com/mokoker/Superz/blob/master/figures/330x.jpg)
+
+full hd image
+![bladerunner low](https://github.com/mokoker/Superz/blob/master/figures/409lo.jpg)
+
+4k image
+![bladerunner high](https://github.com/mokoker/Superz/blob/master/figures/409x.jpg)
