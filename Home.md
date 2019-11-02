@@ -51,7 +51,7 @@ original
 
 ![original](https://github.com/mokoker/Superz/blob/master/figures/16x2original.png)
 
-supermoviechunks notebook scales a full hd movie to a 4 movie.
+supermoviechunks notebook scales a full hd movie to a 4k movie. Here are 3 screens from blade runner model(selected ones with problems try to find them :))
 
 full hd image
 ![bladerunner low](https://github.com/mokoker/Superz/blob/master/figures/330lo.jpg)
