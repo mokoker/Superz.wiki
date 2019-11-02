@@ -50,3 +50,11 @@ regenerated 2
 original 
 
 ![original](https://github.com/mokoker/Superz/blob/master/figures/16x2original.png)
+
+supermoviechunks notebook scales a full hd movie to a 4 movie.
+
+full hd image
+![bladerunner low](https://github.com/mokoker/Superz/blob/master/figures/330lo.jpg)
+
+4k image
+![bladerunner high](https://github.com/mokoker/Superz/blob/master/figures/330x.jpg)
